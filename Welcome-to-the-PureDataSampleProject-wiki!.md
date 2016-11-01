@@ -9,3 +9,7 @@ This projects provides a simple project to get a starting point for developing m
 2. Get Android Studio ready. Download > Install > Update/Install Android SDK > Start
 3. Import the project using the wizard. The project will be recognised as gradle project and can be easily imported.
 4. Deploy the app using the Android Run Configuration
+
+# Contributions
+Many thanks to the following developers helping me improving this project:
+* [https://github.com/olidroide](olidroide)
