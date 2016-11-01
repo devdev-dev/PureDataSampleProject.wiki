@@ -1,6 +1,4 @@
-Welcome to the PureDataSampleProject wiki!
-
-# Introduction
+# Introduction - Welcome traveller!
 With this project I want to provide a simple application as sample how to develop musical apps on Android using the pure data programming language through the pd-for-android wrapper.
 For more information check out my journal entry: [DeviantDev Journal](http://www.journal.deviantdev.com/pure-data-for-android-jcenter-gradle-dependecy/)
 
