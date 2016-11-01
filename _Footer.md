@@ -1,1 +1,1 @@
-Test
+Check out my blog: [www.journal.deviantdev.com](www.journal.deviantdev.com) | Hendrik Schuster
